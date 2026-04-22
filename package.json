@@ -1,0 +1,11 @@
+{
+  "name": "snakes-and-ladders",
+  "version": "1.0.0",
+  "description": "A command-line Snakes and Ladders game in Node.js",
+  "main": "snakesandladders.js",
+  "scripts": {
+    "start": "node snakesandladders.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
